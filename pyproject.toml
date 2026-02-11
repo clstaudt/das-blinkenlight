@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "blinkenlight"
+version = "0.1.0"
+description = "Drive a Blink(1) mk3 USB LED with real-time GPU/CPU load on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "cls" }]
+keywords = ["blink1", "led", "gpu", "cpu", "monitoring", "apple-silicon"]
+classifiers = [
+    "Environment :: MacOS X",
+    "Intended Audience :: Developers",
+    "Topic :: System :: Monitoring",
+]
+
+[project.scripts]
+blinkenlight = "blinkenlight.cli:main"
