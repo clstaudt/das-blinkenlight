@@ -1,4 +1,4 @@
-# blinkenlight
+# Das blinkenlight
 
 Drive a **Blink(1) mk3** USB LED to display real-time GPU and CPU utilisation on an Apple Silicon Mac.
 
